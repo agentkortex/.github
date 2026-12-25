@@ -24,6 +24,6 @@ Access follows each person's profile. Reading the images and signing the report 
 
 ## Talk to us
 
-[Request a demo](https://keuron.ai/en/contact) · [contact@agentkortex.com](mailto:contact@agentkortex.com) · [LinkedIn](https://www.linkedin.com/company/keuronai) · [Instagram](https://www.instagram.com/keuronai/) · [Facebook](https://www.facebook.com/agentkortex)
+[Request a demo](https://keuron.ai/en/contact) · [contact@agentkortex.com](mailto:contact@agentkortex.com) · [LinkedIn](https://www.linkedin.com/company/keuronai) · [Instagram](https://www.instagram.com/keuronai/) · [Facebook](https://www.facebook.com/keuronai)
 
 [Português](https://keuron.ai/pt-br) · [English](https://keuron.ai/en) · [Español](https://keuron.ai/es)
